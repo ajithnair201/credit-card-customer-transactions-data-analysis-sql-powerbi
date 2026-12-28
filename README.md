@@ -1,34 +1,27 @@
 Credit Card Customer & Transactions Data Analysis
 
-1.	Objective 
+Scenario
+-	A credit card company wants to understand their business using the customer and transactions data to gain insights to plan business growth
 
--	Build a weekly credit card customers and transactions dashboard that provides insights into performance metrics and trends enabling stakeholders to monitor and analyze credit card operations effectively.
+Goal
+-	Analyze weekly revenue trend and do customer segmentation by revenue 
+-	Analyze Quarterly revenue and transactions count trend 
 
+Analysis done
+-	Pulled data from SQL server into Power BI
+-	Built DAX measures and Time Intelligence functions to measure business performance
+-	Built an interactive dashboard to get business insights
 
-2.	Goal
+Result (Insights)
+-	Average customer satisfaction score of 3.9 indicates te need for improving the service quality
+-	Male customers contribute 55% of total revenue
+-	Businessmen and white-collar workers in the age group of 40-60 are key revenue drivers
+-	Texas, New York and California generate most revenue
+-	Blue card is the dominant card category generating $46.13M
+-	Q3 showed peak in card usage 
+-	Most transactions are done for bill payments i.e. $14M
+-	Physical use of card is more preferred than online usage. 
 
-•	Measure Total Revenue, Total Interest earned, Total Transactions, Customer Satisfaction Score.
-•	Week-over-Week Revenue Growth 
-•	Customer Segmentation & Card Category Performance
-•	Quarterly Revenue & Transactions growth
-•	Identify spending and card usage patterns.  
-
-
-3.	Analysis done
-
--	Connected Power BI Desktop with SQL Server and pulled the required tables into Power BI.
--	Created aggregated columns Age Group and Income Group using DAX functions for customer segmentation to understand spending patterns across age and income groups.
--	Created DAX measures to see week-over-week growth in revenue 
-
-
-4.	Results
-Built an interactive Power BI dashboard showing
--	KPIs measuring total revenue, total interest earned, total transaction volume, Customer Satisfaction score.
--	Chart visual showing Week-over-Week revenue growth trend.
--	Table showing customer segments and card category performance.
--	Chart visuals showing patterns in customer segments.
--	Charts visual to identify quarterly revenue and transactions volume growth.
--	Visuals showing spending and card usage patterns. 
   
 
 

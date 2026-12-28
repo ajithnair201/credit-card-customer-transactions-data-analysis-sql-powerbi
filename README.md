@@ -4,8 +4,8 @@ Scenario
 -	A credit card company wants to understand their business using the customer and transactions data to gain insights to plan business growth
 
 Goal
--	Analyze weekly revenue trend and do customer segmentation by revenue 
--	Analyze Quarterly revenue and transactions count trend 
+-	Analyze trends and do customer segmentation by revenue 
+-	Analyze transaction trends
 
 Analysis done
 -	Pulled data from SQL server into Power BI
